@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "updated_at": "2026-12-27T00:00:00Z",
+  "pages": [
+    {
+      "file": "pages/page-1.json",
+      "count": 1
+    }
+  ]
+}

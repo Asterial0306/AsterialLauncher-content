@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "2026-12-27-asterial-launcher-0-2-0",
+      "title": "AsterialLauncher 0.2.0 正式发布",
+      "summary": "新增公告与更新入口、应用内更新下载，补全中文翻译并修复语言设置页面。",
+      "date": "2026-12-27",
+      "tags": ["更新", "公告"],
+      "pinned": true,
+      "content": "items/2026-12-27-asterial-launcher-0-2-0.md",
+      "cover": null
+    }
+  ]
+}
