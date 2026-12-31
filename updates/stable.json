@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "0.2.1",
-  "released_at": "2027-01-01T00:00:00Z",
-  "notes_url": "updates/notes/0.2.1.md",
+  "version": "0.2.0",
+  "released_at": "2026-12-27T00:00:00Z",
+  "notes_url": "updates/notes/0.2.0.md",
   "assets": {
     "windows-x86_64": {
       "urls": [
-        "https://raw.githubusercontent.com/Asterial0306/AsterialLauncher-content/main/updates/test-assets/AsterialLauncher_0.2.1_x64-setup.exe"
+        "https://github.com/Asterial0306/AsterialLauncher/releases/download/v0.2.0/AsterialLauncher_0.2.0_x64-setup.exe"
       ],
-      "file_name": "AsterialLauncher_0.2.1_x64-setup.exe",
-      "size": 4096,
-      "sha256": "2696536230783b3afad35cdc5c8daa057783e478bbf750f6f9e9aeb8e9745728"
+      "file_name": "AsterialLauncher_0.2.0_x64-setup.exe",
+      "size": null,
+      "sha256": null
     }
   }
 }
