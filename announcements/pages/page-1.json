@@ -1,13 +1,13 @@
 {
   "items": [
     {
-      "id": "2026-12-27-asterial-launcher-0-2-0",
+      "id": "2027-01-01-asterial-launcher-0-2-0",
       "title": "AsterialLauncher 0.2.0 正式发布",
-      "summary": "新增公告与更新入口、应用内更新下载，补全中文翻译并修复语言设置页面。",
-      "date": "2026-12-27",
+      "summary": "新增离线账户登录与本地皮肤支持，以及公告与更新中心、应用内更新下载，补全中文翻译并修复语言设置页面。",
+      "date": "2027-01-01",
       "tags": ["更新", "公告"],
       "pinned": true,
-      "content": "items/2026-12-27-asterial-launcher-0-2-0.md",
+      "content": "items/2027-01-01-asterial-launcher-0-2-0.md",
       "cover": null
     }
   ]

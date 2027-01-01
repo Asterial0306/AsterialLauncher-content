@@ -13,9 +13,11 @@ AsterialLauncher 的远程内容仓库，用于存放启动器公告与版本更
 
 ## 访问地址
 
-- GitHub Pages：`https://asterial0306.github.io/AsterialLauncher-content/`
-- jsDelivr：`https://cdn.jsdelivr.net/gh/Asterial0306/AsterialLauncher-content@main/`
-- Raw：`https://raw.githubusercontent.com/Asterial0306/AsterialLauncher-content/main/`
+启动器按以下顺序依次尝试，单条线路超时后自动切换到下一条：
+
+1. Raw：`https://raw.githubusercontent.com/Asterial0306/AsterialLauncher-content/main/`
+2. GitHub Pages：`https://asterial0306.github.io/AsterialLauncher-content/`
+3. jsDelivr：`https://cdn.jsdelivr.net/gh/Asterial0306/AsterialLauncher-content@main/`
 
 ## 发布新版本
 
